@@ -10,9 +10,9 @@
 ```
 goit-markup-hw-01/
 ├── images/
-│   ├── camila-garcia.jpg
-│   ├── daniel-wilson.jpg
-│   ├── mark-guerrero.jpg
-│   └── tom-ford.jpg
+│   ├── team-3.jpg
+│   ├── team-4.jpg
+│   ├── team-1.jpg
+│   └── team-2.jpg
 └── index.html
 ```
